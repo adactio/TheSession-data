@@ -3813,8 +3813,8 @@ id,artist,recording,track,number,tune,tune_id
 6868,"Alex Reidinger","The Pleasures Of Hope",10,1,"Paddy Fahy's",4273
 6868,"Alex Reidinger","The Pleasures Of Hope",10,2,"Lad O'Beirne's",2316
 6868,"Alex Reidinger","The Pleasures Of Hope",11,1,"Cró Na nGabhar",9433
-6868,"Alex Reidinger","The Pleasures Of Hope",11,2,"Gan Ainm",
-6868,"Alex Reidinger","The Pleasures Of Hope",12,1,"Ebb Tide, The",533
+6868,"Alex Reidinger","The Pleasures Of Hope",11,2,"Allistrum's March",6188
+6868,"Alex Reidinger","The Pleasures Of Hope",12,1,"Ebb Tide, The",2126
 6868,"Alex Reidinger","The Pleasures Of Hope",12,2,"Seán Ó Duibhir A'Ghleanna",6554
 6868,"Alex Reidinger","The Pleasures Of Hope",13,1,"Tenpenny Piece, The",5818
 6868,"Alex Reidinger","The Pleasures Of Hope",13,2,"John Daly's",
@@ -6678,7 +6678,7 @@ id,artist,recording,track,number,tune,tune_id
 7695,Anam,Saoirse,7,1,November,16010
 7695,Anam,Saoirse,8,1,"Wild Mountain Thyme",10655
 7695,Anam,Saoirse,9,1,"Forever Free",
-7695,Anam,Saoirse,10,1,"Rosemary Lane",
+7695,Anam,Saoirse,10,1,"Rosemary Lane",2651
 7695,Anam,Saoirse,11,1,"To Be With You",
 7695,Anam,Saoirse,12,1,"Hush, Hush, Time To Be Sleeping",470
 3116,"Anam Chara","The Autumn Time Is Coming",1,1,"Finnegan's Wake",1785
@@ -14042,7 +14042,7 @@ id,artist,recording,track,number,tune,tune_id
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",4,4,"Athole Plaid, The",
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",4,5,"Kilt Is My Delight, The",642
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",4,6,"Mrs Morthland's",
-5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",5,1,"Burning Of The Piper's Hut, The",660
+5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",5,1,"Burning Of The Piper's Hut, The",
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",5,2,"Heights Of Alma, The",4991
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",5,3,"Stumblin' Thro Auld Reekie",
 5195,"Ben Miller & Anita MacDoanld","A Day At The Lake",5,4,"Heights Of Dargai, The",9821
@@ -18705,7 +18705,7 @@ id,artist,recording,track,number,tune,tune_id
 1081,"Boys Of The Lough","Midwinter Night's Dream",8,2,"Garster's Dream",4808
 1081,"Boys Of The Lough","Midwinter Night's Dream",8,3,"Brig, The",2203
 1081,"Boys Of The Lough","Midwinter Night's Dream",9,1,"Trowie Burn, The",9986
-1081,"Boys Of The Lough","Midwinter Night's Dream",10,1,"Hare's Lament, The",
+1081,"Boys Of The Lough","Midwinter Night's Dream",10,1,"Hare's Lament, The",27069
 1081,"Boys Of The Lough","Midwinter Night's Dream",11,1,"Day Dawn, The",7245
 1081,"Boys Of The Lough","Midwinter Night's Dream",11,2,"Papa Stour Sword Dance, The",8622
 1081,"Boys Of The Lough","Midwinter Night's Dream",11,3,"Cross, The",12375
@@ -18819,7 +18819,7 @@ id,artist,recording,track,number,tune,tune_id
 3217,"Boys Of The Lough","The Day Dawn",8,2,"Garster's Dream",4808
 3217,"Boys Of The Lough","The Day Dawn",8,3,"Da Brig",2203
 3217,"Boys Of The Lough","The Day Dawn",9,1,"Da Trowie Burn",9986
-3217,"Boys Of The Lough","The Day Dawn",10,1,"Hare's Lament, The",
+3217,"Boys Of The Lough","The Day Dawn",10,1,"Hare's Lament, The",27069
 3217,"Boys Of The Lough","The Day Dawn",11,1,"Da Day Dawn",7245
 3217,"Boys Of The Lough","The Day Dawn",11,2,"Papa Stour Sword Dance, The",8622
 3217,"Boys Of The Lough","The Day Dawn",11,3,"Cross, The",12375
@@ -23119,7 +23119,7 @@ id,artist,recording,track,number,tune,tune_id
 2156,Bua,"Live At Martyrs'",8,3,"Durrow, The",1574
 2156,Bua,"Live At Martyrs'",9,1,"Jig Of Slurs, The",35
 2156,Bua,"Live At Martyrs'",9,2,"September Wedding, The",4796
-2156,Bua,"Live At Martyrs'",9,3,"Padraig O'Keefe's",4103
+2156,Bua,"Live At Martyrs'",9,3,"Padraig O'Keefe's",
 2156,Bua,"Live At Martyrs'",10,1,"Sadhbh Ní Bhruinnella",
 2156,Bua,"Live At Martyrs'",11,1,Lisnagun,3842
 2156,Bua,"Live At Martyrs'",11,2,"Aaron's Quay",2266
@@ -23536,7 +23536,7 @@ id,artist,recording,track,number,tune,tune_id
 5435,"Bully's Acre","The Twelve Pins",10,2,"Paddy Ryan's Dream",79
 5435,"Bully's Acre","The Twelve Pins",10,3,"Twelve Pins, The",1333
 3426,Bumblebees,Bumblebees,1,1,"Le Batteux",14373
-3426,Bumblebees,Bumblebees,1,2,"Mick Connelly's",
+3426,Bumblebees,Bumblebees,1,2,"Mick Connelly's",2776
 3426,Bumblebees,Bumblebees,1,3,"Guns Of The Magnificent Seven, The",40
 3426,Bumblebees,Bumblebees,2,1,"Drops Of Spring Water",428
 3426,Bumblebees,Bumblebees,2,2,"Moos And Hoos",
@@ -24137,6 +24137,33 @@ id,artist,recording,track,number,tune,tune_id
 5901,"Caesar Pacifici & Brian Brooks","In Good Company",10,2,"John Stenson's",1155
 5901,"Caesar Pacifici & Brian Brooks","In Good Company",11,1,"Sligo Indians, The",659
 5901,"Caesar Pacifici & Brian Brooks","In Good Company",12,1,"Last, The",1893
+8675,"Cáit Reed","Irish Fiddle",1,1,"Tempest, The",1004
+8675,"Cáit Reed","Irish Fiddle",1,2,"Rolling In The Barrel",500
+8675,"Cáit Reed","Irish Fiddle",2,1,"A Fig For A Kiss",750
+8675,"Cáit Reed","Irish Fiddle",2,2,"Cooley's Morning Dew",
+8675,"Cáit Reed","Irish Fiddle",3,1,"Rolling Wave, The",88
+8675,"Cáit Reed","Irish Fiddle",4,1,"Orphan, The",217
+8675,"Cáit Reed","Irish Fiddle",4,2,"Swans, The",
+8675,"Cáit Reed","Irish Fiddle",4,3,"Man Of The House",222
+8675,"Cáit Reed","Irish Fiddle",5,1,"Love Lie Beside Me",4303
+8675,"Cáit Reed","Irish Fiddle",6,1,"Katherine Kelly's Delight",953
+8675,"Cáit Reed","Irish Fiddle",6,2,Cucanandy,1374
+8675,"Cáit Reed","Irish Fiddle",7,1,"Casadh An tSúgáin",1668
+8675,"Cáit Reed","Irish Fiddle",8,1,"Lord Mayo",638
+8675,"Cáit Reed","Irish Fiddle",9,1,"Burnt Old Man, The",1029
+8675,"Cáit Reed","Irish Fiddle",9,2,"Bank Of Turf, The",1128
+8675,"Cáit Reed","Irish Fiddle",9,3,"Charles O'Connor",3068
+8675,"Cáit Reed","Irish Fiddle",10,1,"Master Crowley",281
+8675,"Cáit Reed","Irish Fiddle",10,2,"Roscommon Reel, The",
+8675,"Cáit Reed","Irish Fiddle",11,1,"Green Fields Of America, The",695
+8675,"Cáit Reed","Irish Fiddle",12,1,"Little Tree, The",
+8675,"Cáit Reed","Irish Fiddle",12,2,"Duck, The",3347
+8675,"Cáit Reed","Irish Fiddle",13,1,"Merry Sisters, The",1313
+8675,"Cáit Reed","Irish Fiddle",13,2,"Antrim Rose, The",3049
+8675,"Cáit Reed","Irish Fiddle",13,3,"John Stenson's",1155
+8675,"Cáit Reed","Irish Fiddle",14,1,"O'Carolan's Farewell To Music",244
+8675,"Cáit Reed","Irish Fiddle",14,2,"Cuilcagh Mountains, The",3223
+8675,"Cáit Reed","Irish Fiddle",15,1,"Pearl, The",6417
 8482,"Caitlin Finley & Will Woodson","Once Through The Hall",1,1,"Peeler's Jacket",1343
 8482,"Caitlin Finley & Will Woodson","Once Through The Hall",1,2,"Duke Of Leinster",1385
 8482,"Caitlin Finley & Will Woodson","Once Through The Hall",2,1,"Tom Busby's",2860
@@ -25275,7 +25302,7 @@ id,artist,recording,track,number,tune,tune_id
 553,"Caoilte O'Suilleabhain","Before Leaving",10,1,"O'Carolan's Draught",1421
 553,"Caoilte O'Suilleabhain","Before Leaving",11,1,"Cuil Fada",
 553,"Caoilte O'Suilleabhain","Before Leaving",11,2,"Johnny Doherty's",201
-4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",1,1,"Rainy Day, The",15983
+4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",1,1,"Rainy Day, The",1807
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",1,2,"Sword In Hand, The",1011
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",1,3,"Toss The Feathers",113
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",2,1,"Stone In The Field, The",942
@@ -25293,7 +25320,7 @@ id,artist,recording,track,number,tune,tune_id
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",7,1,"Quilty Shore",3437
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",7,2,"Cailleach Na Tuirne",2254
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",8,1,"Ríl An Spidéil",5529
-4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",8,2,"Queen Of May",6263
+4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",8,2,"Queen Of May",2518
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",8,3,Gillespie's,4028
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",9,1,Eochaill,5322
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",10,1,"Pipe On The Hob, The",81
@@ -25312,7 +25339,7 @@ id,artist,recording,track,number,tune,tune_id
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",16,2,"Paddy Fahy's",5953
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",16,3,"Old John's",57
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",17,1,"Morning Dew, The",69
-4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",17,2,"Garrett Barry's",544
+4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",17,2,"Garrett Barry's",3434
 4444,"Caoimhín & Seán Ó Fearghaíl and Tomás Ó Gealbháin","Lá ag Ól Uisce",17,3,"Michelle O'Sullivan's",1360
 6813,"Caoimhín Ó Fearghail","The Ace and Deuce of Piping Volume 4 - Uilleann Piping from County Waterford",1,1,"Mary McMahon",1934
 6813,"Caoimhín Ó Fearghail","The Ace and Deuce of Piping Volume 4 - Uilleann Piping from County Waterford",1,2,"Reel Of Mullinavat, The",1339
@@ -31000,7 +31027,7 @@ id,artist,recording,track,number,tune,tune_id
 7711,"Cherish The Ladies","A Star in the East",11,1,"A Christmas Childhood",
 7711,"Cherish The Ladies","A Star in the East",11,2,"Bleak Midwinter, The",
 7711,"Cherish The Ladies","A Star in the East",12,1,"Deck The Halls",8086
-7711,"Cherish The Ladies","A Star in the East",12,2,"John Clifford's #1",
+7711,"Cherish The Ladies","A Star in the East",12,2,"John Clifford's #1",3835
 7711,"Cherish The Ladies","A Star in the East",12,3,"Jingle Bells",11656
 7711,"Cherish The Ladies","A Star in the East",13,1,"New Year's Eve",9715
 1058,"Cherish The Ladies","Across The Waves",1,1,"Cat's Meow, The",342
@@ -38533,9 +38560,9 @@ id,artist,recording,track,number,tune,tune_id
 8587,Cuas,"Mo Naomhóigín Ó",2,3,"Green Groves Of Erin, The",41
 8587,Cuas,"Mo Naomhóigín Ó",2,4,"Graf Spee, The",581
 8587,Cuas,"Mo Naomhóigín Ó",3,1,"Tír Na NÓg",17625
-8587,Cuas,"Mo Naomhóigín Ó",4,1,"Ballydesmond, The",238
+8587,Cuas,"Mo Naomhóigín Ó",4,1,"Ballydesmond, The",15185
 8587,Cuas,"Mo Naomhóigín Ó",4,2,"Trasna Na dTonnta",1110
-8587,Cuas,"Mo Naomhóigín Ó",4,3,"Pádraig O'Keefe's",154
+8587,Cuas,"Mo Naomhóigín Ó",4,3,"Pádraig O'Keefe's",
 8587,Cuas,"Mo Naomhóigín Ó",5,1,"Breton Wedding ",2176
 8587,Cuas,"Mo Naomhóigín Ó",5,2,"Boys Of Ballisodare, The",1340
 8587,Cuas,"Mo Naomhóigín Ó",5,3,"Tá Dhá Ghabhairín Bhuí Agam",3091
@@ -43475,25 +43502,72 @@ id,artist,recording,track,number,tune,tune_id
 3304,"David Greenberg","Spring Any Day Now - Music Of 18th Century Scotland",13,2,"Dad's Day '87",
 3304,"David Greenberg","Spring Any Day Now - Music Of 18th Century Scotland",14,1,"Lachlann Dubh",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",1,1,"Mary Gray",
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",2,1,"Jackie & Mamie MacDougall's; Buddy's Detour, Francis Xavier Kennedy MacDonald 'Big Alex Miramichi'",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",1,2,"Miss Pensy MacDonald",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",1,3,"Flagon, The",13022
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",2,1,"Jackie & Mamie MacDougall's",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",2,2,"Buddy's Detour",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",2,3,"Francis Xavier Kennedy MacDonald",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",3,1,"Welcome Sara Malaney",23700
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",4,1,"New Year's Day",24615
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,1,"Whisky In The Fuarag",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",3,2,"A Mary MacDonald",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",3,3,"A Duncan MacQuarrie",18619
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",3,4,"Miss MacKenzie Of Ness House",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",3,5,"Compliments To Margaret MacPhee",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",4,1,"Another Mary MacDonald",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",4,2,"New Year's Day",15102
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",4,3,"Wedderburn House",13114
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",4,4,"Ram's Horns",16487
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,1,"Lady Carmichael Of Castlecraig",7247
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,2,"Whisky In The Fuarag",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,3,"New Culloden Well",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,4,"Lady Muir MacKenzie",12498
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,5,"Fife Hunt",3707
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",5,6,"General MacDonald's",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",6,1,"Gicht Castle",
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",7,1,"High Bass Modal",
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",8,1,"Kate's Fancy",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",6,2,Banks,922
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",6,3,"Recluse, The",5793
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",7,1,"Editor's Favourite",18555
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",7,2,"Blair Drummond",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",7,3,"Yet Another Mary MacDonald",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",7,4,"Reel Of Tulloch",7033
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",8,1,"Maids Of Islay, The",14397
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",8,2,"Kate's Fancy",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",8,3,"Keeper Of Delight",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",9,1,"Incomparable Doug MacPhee, The",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",9,2,"Mr. Moore",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",9,3,"Miss Farquharson Of Invercauld's",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",9,4,"Coil-a-Creich Inn, Deeside",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",9,5,"John H. Walker",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",10,1,"Warrior, The",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",10,2,"Mathematician, The",1755
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",10,3,"Belle, The",
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",11,1,"Doug's Turn",
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,1,"Compliments To Annabelle",13003
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",10,3,"Belle Of The Stage, The",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",11,1,"Miss Baigrie",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",11,2,"Janet Beaton's",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,1,"Dr. Alistair C. MacLaren",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,2,"Compliments To Annabelle",13003
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,3,"Dusky Meadow",7681
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,4,"Colonel McBain's Fancy",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,5,"MacKinnon's Other Rant",13416
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",12,6,"Little Donald's Wife",13611
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",13,1,"Delvin Side",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",13,2,"Bog An Lochan",1749
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",13,3,"Flora MacDonald",2629
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",13,4,"MacKinnon's Brook",12617
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",14,1,"Togo Farewell",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",15,1,"Lord Moira",3262
-3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,1,"Christie Campbell",13195
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",15,2,"New Brig O' Methlick, The",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",15,3,"Miss Erskine Of Torry",11743
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",15,4,"Lady Alexander Russell",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",15,5,"Miser, The",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,1,"Mary And Duncan's",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,2,"Christie Campbell",13195
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,3,"Sarah MacArthur's",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,4,"Straw Man, The",13192
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",16,5,"Lea Rig, The",7451
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",17,1,"Corporal AB",6383
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",17,2,"Mrs. A. MacGlashan",
 3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",18,1,"Joe's Favourite",
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",18,2,"Yetts Of Muckart, The",10752
+3742,"David Greenberg, Doug MacPhee","Tunes Until Dawn",18,3,"Don Leo Rankin",
 1200,"David Hammond","I Am The Wee Falorie Man",1,1,"Cruise Of The Calabar",
 1200,"David Hammond","I Am The Wee Falorie Man",2,1,"As I Roved Out",1594
 1200,"David Hammond","I Am The Wee Falorie Man",3,1,"Wee Falorie Man, The",
@@ -44761,6 +44835,42 @@ id,artist,recording,track,number,tune,tune_id
 419,"Deaf Shepherd",Synergy,12,1,Lopsided,
 419,"Deaf Shepherd",Synergy,12,2,"Mrs. Evelyn Shears",
 419,"Deaf Shepherd",Synergy,12,3,"Keys, Money, Fags",
+8676,"Dean Crouch","Top Box",1,1,"Above And Beyond",3137
+8676,"Dean Crouch","Top Box",1,2,"Western, The",3548
+8676,"Dean Crouch","Top Box",1,3,"Queen Of The West, The",928
+8676,"Dean Crouch","Top Box",1,4,Unknown,
+8676,"Dean Crouch","Top Box",2,1,"Egyptian, The",17721
+8676,"Dean Crouch","Top Box",2,2,"Hut On Staffin Island, The",2067
+8676,"Dean Crouch","Top Box",2,3,"MacArthur Road",2221
+8676,"Dean Crouch","Top Box",2,4,"Culfadda, The",1523
+8676,"Dean Crouch","Top Box",2,5,"Congress, The",208
+8676,"Dean Crouch","Top Box",3,1,"Boys Of The Town, The",1035
+8676,"Dean Crouch","Top Box",3,2,"My Darling Asleep",76
+8676,"Dean Crouch","Top Box",3,3,"Maid On The Green",1831
+8676,"Dean Crouch","Top Box",4,1,"Boys Of Ballisodare",1340
+8676,"Dean Crouch","Top Box",4,2,"Whinny Hills Of Leitrim",1064
+8676,"Dean Crouch","Top Box",4,3,"Rocky Road To Dublin",593
+8676,"Dean Crouch","Top Box",5,1,"Merrily Kiss The Quaker",70
+8676,"Dean Crouch","Top Box",5,2,"Going To The Well For Water",455
+8676,"Dean Crouch","Top Box",5,3,"Dingle Regatta, The",23
+8676,"Dean Crouch","Top Box",6,1,Unknown,
+8676,"Dean Crouch","Top Box",6,2,"Marque Of Lorne, The",508
+8676,"Dean Crouch","Top Box",7,1,Unknown,
+8676,"Dean Crouch","Top Box",7,2,"Devil's Dream, The",259
+8676,"Dean Crouch","Top Box",7,3,"Big John MacNeill",1002
+8676,"Dean Crouch","Top Box",7,4,"Glasgow, The",248
+8676,"Dean Crouch","Top Box",7,5,Unknown,
+8676,"Dean Crouch","Top Box",8,1,Unknown,
+8676,"Dean Crouch","Top Box",8,2,"Peeking Pup, The",5188
+8676,"Dean Crouch","Top Box",8,3,"Munster Bacon",2684
+8676,"Dean Crouch","Top Box",9,1,Unknown,
+8676,"Dean Crouch","Top Box",9,2,"Another Jig Will Do",276
+8676,"Dean Crouch","Top Box",9,3,"Sport Of The Chase, The",854
+8676,"Dean Crouch","Top Box",9,4,Unknown,
+8676,"Dean Crouch","Top Box",10,1,"Bunch Of Roses, The",709
+8676,"Dean Crouch","Top Box",10,2,"New House, The",2484
+8676,"Dean Crouch","Top Box",11,1,"Glasgow, The",248
+8676,"Dean Crouch","Top Box",11,2,Unknown,
 2370,"Dean Magraw and John Williams","Celtic Passion",1,1,"A Fig For A Kiss",750
 2370,"Dean Magraw and John Williams","Celtic Passion",1,2,"Tongs By The Fire, The",1569
 2370,"Dean Magraw and John Williams","Celtic Passion",2,1,"I Know My Love",19633
@@ -53041,7 +53151,7 @@ id,artist,recording,track,number,tune,tune_id
 7975,"Eimear Arkins","Here & There",2,1,"Dobbin's Flowery Vale",
 7975,"Eimear Arkins","Here & There",3,1,Tuttle's,528
 7975,"Eimear Arkins","Here & There",3,2,"Hanging On Halliday",
-7975,"Eimear Arkins","Here & There",4,1,"Hare's Lament, The",
+7975,"Eimear Arkins","Here & There",4,1,"Hare's Lament, The",27069
 7975,"Eimear Arkins","Here & There",5,1,"Lone Shanakyle",21776
 7975,"Eimear Arkins","Here & There",5,2,"Elizabeth Kelly's Delight",953
 7975,"Eimear Arkins","Here & There",6,1,"Caisleán An Óir",2170
@@ -53277,7 +53387,7 @@ id,artist,recording,track,number,tune,tune_id
 1287,Elandir,"Do You Know Eddy Kelly?",7,1,"Jackson And Jane",
 1287,Elandir,"Do You Know Eddy Kelly?",8,1,"Rose In The Heather, The",447
 1287,Elandir,"Do You Know Eddy Kelly?",8,2,"Lonesome, The",273
-1287,Elandir,"Do You Know Eddy Kelly?",8,3,Kerry,322
+1287,Elandir,"Do You Know Eddy Kelly?",8,3,"Kerry Jig, The",2188
 1824,Elandir,"Rolling Harbour",1,1,"Thos Byrne's",
 1824,Elandir,"Rolling Harbour",1,2,"Sean O'Cealleigh's",
 1824,Elandir,"Rolling Harbour",1,3,Aughacashel,1498
@@ -66520,6 +66630,33 @@ id,artist,recording,track,number,tune,tune_id
 7734,"Graham MacKenzie","The Dawning",9,2,"Two Degree Triangle, The",
 7734,"Graham MacKenzie","The Dawning",9,3,"Beautiful Drop Shot, The",
 7734,"Graham MacKenzie","The Dawning",10,1,Kirkhill,3832
+8677,"Graham MacKenzie and Rory Matheson","Take Six",1,1,Louise's,18863
+8677,"Graham MacKenzie and Rory Matheson","Take Six",1,2,"Holly Bush, The",1566
+8677,"Graham MacKenzie and Rory Matheson","Take Six",1,3,"Beare Island",696
+8677,"Graham MacKenzie and Rory Matheson","Take Six",2,1,"Skylark's Ascension",5826
+8677,"Graham MacKenzie and Rory Matheson","Take Six",2,2,"Dr Iain MacAonghais",
+8677,"Graham MacKenzie and Rory Matheson","Take Six",2,3,"Skyeman's, The",8999
+8677,"Graham MacKenzie and Rory Matheson","Take Six",3,1,"Irene Meldrum's Welcome To Bon Accord",13364
+8677,"Graham MacKenzie and Rory Matheson","Take Six",3,2,"Maggie Cameron",1876
+8677,"Graham MacKenzie and Rory Matheson","Take Six",3,3,"John Garroway",
+8677,"Graham MacKenzie and Rory Matheson","Take Six",3,4,"Stone Frigate, The",7067
+8677,"Graham MacKenzie and Rory Matheson","Take Six",4,1,"Whittamore Road",21215
+8677,"Graham MacKenzie and Rory Matheson","Take Six",5,1,"Blue Friesian, The",9253
+8677,"Graham MacKenzie and Rory Matheson","Take Six",5,2,"Musical Chisholm Household, The",19875
+8677,"Graham MacKenzie and Rory Matheson","Take Six",5,3,"Lads Of Mull",10988
+8677,"Graham MacKenzie and Rory Matheson","Take Six",5,4,"Palmer's Gate",1020
+8677,"Graham MacKenzie and Rory Matheson","Take Six",6,1,"Three Deer And A Hare",10487
+8677,"Graham MacKenzie and Rory Matheson","Take Six",6,2,"Waiting For Janet",3425
+8677,"Graham MacKenzie and Rory Matheson","Take Six",7,1,"Blair Drummond",
+8677,"Graham MacKenzie and Rory Matheson","Take Six",7,2,"Herd Laddie's",
+8677,"Graham MacKenzie and Rory Matheson","Take Six",8,1,"Lad O'Beirne's",406
+8677,"Graham MacKenzie and Rory Matheson","Take Six",8,2,"Graf Spee, The",581
+8677,"Graham MacKenzie and Rory Matheson","Take Six",8,3,"Old King's",16585
+8677,"Graham MacKenzie and Rory Matheson","Take Six",8,4,"Devil's Delight, The",10275
+8677,"Graham MacKenzie and Rory Matheson","Take Six",9,1,"Field Of The Fair Haired Boy",
+8677,"Graham MacKenzie and Rory Matheson","Take Six",10,1,"King Robert The Bruce",16624
+8677,"Graham MacKenzie and Rory Matheson","Take Six",10,2,"Spey In Spate, The",2602
+8677,"Graham MacKenzie and Rory Matheson","Take Six",10,3,"Baker, The",3861
 7197,"Graham Townsend","Graham Townsend's 100 Fiddle Hits - 35th. Anniversary Collection",1,1,"Crooked Stovepipe",6061
 7197,"Graham Townsend","Graham Townsend's 100 Fiddle Hits - 35th. Anniversary Collection",1,2,"Arkansas Traveller",5583
 7197,"Graham Townsend","Graham Townsend's 100 Fiddle Hits - 35th. Anniversary Collection",1,3,"Old Joe Clark",8507
@@ -69362,7 +69499,7 @@ id,artist,recording,track,number,tune,tune_id
 4543,"Harry Bradley","The First of May",10,2,Quinn's,11674
 4543,"Harry Bradley","The First of May",11,1,"Humours Of Ballyconnell, The",1428
 4543,"Harry Bradley","The First of May",11,2,"Chicago, The",840
-4543,"Harry Bradley","The First of May",12,1,"Kerry , The",2188
+4543,"Harry Bradley","The First of May",12,1,"Leo Rowsome's Kerry Reel",2253
 4543,"Harry Bradley","The First of May",12,2,"Worn Torn Petticoat, The",1686
 4543,"Harry Bradley","The First of May",13,1,"Laurel Bush, The",883
 4543,"Harry Bradley","The First of May",13,2,"Master's Return, The",1632
@@ -69823,7 +69960,7 @@ id,artist,recording,track,number,tune,tune_id
 7264,"Hedgehog Pie","Hedgehog Pie",1,1,"Planxty Johnson",4242
 7264,"Hedgehog Pie","Hedgehog Pie",1,2,"Big Kerry, The",133
 7264,"Hedgehog Pie","Hedgehog Pie",2,1,Mariners,
-7264,"Hedgehog Pie","Hedgehog Pie",3,1,"Rosemary Lane",
+7264,"Hedgehog Pie","Hedgehog Pie",3,1,"Rosemary Lane",2651
 7264,"Hedgehog Pie","Hedgehog Pie",4,1,"March Of The King Of Laois, The",835
 7264,"Hedgehog Pie","Hedgehog Pie",5,1,Peggy,
 7264,"Hedgehog Pie","Hedgehog Pie",6,1,"New York Trader, The",
@@ -73037,7 +73174,7 @@ id,artist,recording,track,number,tune,tune_id
 5144,Invernalia,"Sol Invictus",5,2,"Kerry (The Gallowglass Jig), The",1369
 5144,Invernalia,"Sol Invictus",5,3,"Kenny Gilles Of Portnalong",1875
 5144,Invernalia,"Sol Invictus",6,1,"Brian Luby's",11631
-5144,Invernalia,"Sol Invictus",6,2,Kerry,2188
+5144,Invernalia,"Sol Invictus",6,2,"Kerry Polka (Andy Irvine's Polka)",2903
 5144,Invernalia,"Sol Invictus",6,3,"Johnny Micky's",18822
 5144,Invernalia,"Sol Invictus",7,1,"Helvic Head",3110
 5144,Invernalia,"Sol Invictus",7,2,"Hag At The Churn, The",829
@@ -76719,7 +76856,7 @@ id,artist,recording,track,number,tune,tune_id
 6816,"Jayne Pomplas","John Byrne's Disco",3,1,"Banish Misfortune",17173
 6816,"Jayne Pomplas","John Byrne's Disco",3,2,"Glen Road To Carrick, The",2285
 6816,"Jayne Pomplas","John Byrne's Disco",4,1,"Lots Of Drops Of Brandy",388
-6816,"Jayne Pomplas","John Byrne's Disco",4,2,Ballyfin,3681
+6816,"Jayne Pomplas","John Byrne's Disco",4,2,"Ballyfin Polka",1564
 6816,"Jayne Pomplas","John Byrne's Disco",5,1,"Tom Billy's",816
 6816,"Jayne Pomplas","John Byrne's Disco",5,2,"Scatter The Mud",728
 6816,"Jayne Pomplas","John Byrne's Disco",5,3,"Mooncoin, The",206
@@ -90470,14 +90607,14 @@ id,artist,recording,track,number,tune,tune_id
 1047,"Karen Tweed","The Silver Spire",3,1,"New House, The",2484
 1047,"Karen Tweed","The Silver Spire",3,2,"Boys Of The Town",1264
 1047,"Karen Tweed","The Silver Spire",3,3,"Rambling Pitchfork, The",89
-1047,"Karen Tweed","The Silver Spire",4,1,"Brid Harper's",2376
-1047,"Karen Tweed","The Silver Spire",4,2,"Denis Langtou's",2556
+1047,"Karen Tweed","The Silver Spire",4,1,"Brid Harper's",2556
+1047,"Karen Tweed","The Silver Spire",4,2,"Denis Langtou's",3788
 1047,"Karen Tweed","The Silver Spire",5,1,"Cuckoo, The",573
 1047,"Karen Tweed","The Silver Spire",5,2,"Tara Brooch, The",3548
 1047,"Karen Tweed","The Silver Spire",5,3,"Smell Of The Bog, The",5905
 1047,"Karen Tweed","The Silver Spire",6,1,"Broken Pledge, The",1423
 1047,"Karen Tweed","The Silver Spire",6,2,"Paddy Lynn's Delight",2083
-1047,"Karen Tweed","The Silver Spire",7,1,"Din Tarrant's",1825
+1047,"Karen Tweed","The Silver Spire",7,1,"Din Tarrant's",4365
 1047,"Karen Tweed","The Silver Spire",7,2,"Captain Byng",1400
 1047,"Karen Tweed","The Silver Spire",7,3,"An Gallope",2593
 1047,"Karen Tweed","The Silver Spire",8,1,"Tommy Peoples'",488
@@ -97282,7 +97419,7 @@ id,artist,recording,track,number,tune,tune_id
 8514,"Laurel Martin","Larks and Thrushes",1,3,"Miss Lyon's Fancy",964
 8514,"Laurel Martin","Larks and Thrushes",2,1,"Newtown Bridge, The",4538
 8514,"Laurel Martin","Larks and Thrushes",2,2,"Thrush In The Bush, The",4039
-8514,"Laurel Martin","Larks and Thrushes",3,1,"An Londubh",1104
+8514,"Laurel Martin","Larks and Thrushes",3,1,"Blackbird, The",4508
 8514,"Laurel Martin","Larks and Thrushes",3,2,"Mrs. Galvin's",10733
 8514,"Laurel Martin","Larks and Thrushes",4,1,"Bill Malley's Polkas",3230
 8514,"Laurel Martin","Larks and Thrushes",4,2,"Jim Corcoran's",
@@ -98381,7 +98518,7 @@ id,artist,recording,track,number,tune,tune_id
 5214,"Legacy Band","Peacock's Feathers",11,1,Kesh,55
 5214,"Legacy Band","Peacock's Feathers",12,1,"Mairi's Wedding",706
 5214,"Legacy Band","Peacock's Feathers",12,2,"Angeline The Baker",14300
-5214,"Legacy Band","Peacock's Feathers",13,1,Kerry,2188
+5214,"Legacy Band","Peacock's Feathers",13,1,"Kerry Polka (Egan's Polka, Peg Ryan's Polka)",39
 5214,"Legacy Band","Peacock's Feathers",14,1,"Simple Gifts",8033
 5214,"Legacy Band","Peacock's Feathers",15,1,"Mississippi Sawyer",5935
 5214,"Legacy Band","Peacock's Feathers",15,2,"Soldier's Joy",1356
@@ -99694,7 +99831,7 @@ id,artist,recording,track,number,tune,tune_id
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",6,1,"Maid On The Green, The",1831
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",6,2,"Humours Of Glin, The",9023
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",6,3,"Paddy Killoran's",1459
-3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",7,1,"Kerry, The",2188
+3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",7,1,"Leo Rowsome's Kerry Reel",2253
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",8,1,"Ladies' Bonnet, The",
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",8,2,"Pinch Of Snuff, The",591
 3265,"Liam O'Connor And Seán McKeon","Dublin Made Me",9,1,Murphy's,2301
@@ -100638,7 +100775,7 @@ id,artist,recording,track,number,tune,tune_id
 3256,"Liz Carroll And John Doyle","Double Play",8,4,"Top Of The Stairs, The",5609
 3256,"Liz Carroll And John Doyle","Double Play",9,1,"John Cahill's",18091
 3256,"Liz Carroll And John Doyle","Double Play",9,2,"Tommy Doyle's",12628
-3256,"Liz Carroll And John Doyle","Double Play",10,1,"Hare's Lament, The",
+3256,"Liz Carroll And John Doyle","Double Play",10,1,"Hare's Lament, The",27069
 3256,"Liz Carroll And John Doyle","Double Play",10,2,"Pat Mahon's",1017
 3256,"Liz Carroll And John Doyle","Double Play",11,1,"Castle Kelly",21
 3256,"Liz Carroll And John Doyle","Double Play",11,2,"Galway Rambler",634
@@ -106230,7 +106367,7 @@ id,artist,recording,track,number,tune,tune_id
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",2,2,"Princess Royal, The",905
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",3,1,"Rose Tree, The",1123
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",4,1,"Old Favourite, The",56
-4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",5,1,"Johnny Mickey Barry's",4097
+4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",5,1,"Johnny Mickey Barry's Polka",
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",5,2,"Freedom Of Ireland, The",
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",6,1,"100 Pipers",1232
 4456,"Martin Ellison, Tony Hall, Dave Roberts, Roger Watson, Edward II & The Red Hot Polkas","English Melodeon Players",7,1,"Sussex, The",12938
@@ -112824,7 +112961,7 @@ id,artist,recording,track,number,tune,tune_id
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",8,3,"Mrs. Crowley's",1833
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",9,1,Cronin's,478
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",9,2,Murphy's,1140
-4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",10,1,"Kerry , The",2188
+4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",10,1,"Kerry  Jig (Mulqueeny's), The",2188
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",10,2,"Captain Jinks",2130
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",10,3,"Merrily Kissed The Quaker's Wife",70
 4415,"Michael Sexton Céilí Band","Michael Sexton Ceili Band, Volume 2: Mad to Dance",10,4,"Girl In Dark Blue, The",159
@@ -113491,7 +113628,7 @@ id,artist,recording,track,number,tune,tune_id
 4157,"Micho Russell","In Our Own Dear Land",5,1,"Humours Of Bandon, The",2193
 4157,"Micho Russell","In Our Own Dear Land",6,1,"Swallows Tail",106
 4157,"Micho Russell","In Our Own Dear Land",7,1,"Harvest Home, The",49
-4157,"Micho Russell","In Our Own Dear Land",8,1,Kerry,2188
+4157,"Micho Russell","In Our Own Dear Land",8,1,"Kerry Slide (Patsy Geary's)",325
 4157,"Micho Russell","In Our Own Dear Land",9,1,"Old Slip",
 4157,"Micho Russell","In Our Own Dear Land",10,1,"Keel Row",1375
 4157,"Micho Russell","In Our Own Dear Land",11,1,Moneymusk,1387
@@ -121187,7 +121324,7 @@ id,artist,recording,track,number,tune,tune_id
 497,Nightingale,"The Coming Dawn",2,2,"Popcorn, The",15254
 497,Nightingale,"The Coming Dawn",3,1,"Schottis Fran Idre",17054
 497,Nightingale,"The Coming Dawn",4,1,"Trois Navires",
-497,Nightingale,"The Coming Dawn",4,2,"Cos, The",
+497,Nightingale,"The Coming Dawn",4,2,"Cos, The",27067
 497,Nightingale,"The Coming Dawn",5,1,"Time Will End",14363
 497,Nightingale,"The Coming Dawn",6,1,"Black Fly Song, The",
 497,Nightingale,"The Coming Dawn",6,2,"Phoenix, The",1105
@@ -123125,7 +123262,7 @@ id,artist,recording,track,number,tune,tune_id
 1380,Oisin,"Celtic Dream",9,2,"Humours Of Whiskey, The",46
 1380,Oisin,"Celtic Dream",10,1,"Salamanca Sister, The",2964
 1380,Oisin,"Celtic Dream",10,2,"Other High, The",1584
-1380,Oisin,"Celtic Dream",11,1,"Rosemary Lane",
+1380,Oisin,"Celtic Dream",11,1,"Rosemary Lane",2651
 1380,Oisin,"Celtic Dream",12,1,Walsh's,2332
 1380,Oisin,"Celtic Dream",12,2,"Echo, The",3630
 1380,Oisin,"Celtic Dream",13,1,Faoilean,
@@ -124290,12 +124427,12 @@ id,artist,recording,track,number,tune,tune_id
 3863,"Olov Johansson And Catriona McKay",Foogy,13,1,"Stolen Watch, The",
 3863,"Olov Johansson And Catriona McKay",Foogy,13,2,Foogy,
 3863,"Olov Johansson And Catriona McKay",Foogy,13,3,"First Mate, The",
-7546,"One for the Foxes","Take a Look Around",1,1,"Lost Pints And Shiny Shoes",
 6796,"One for the Foxes","Take a Look Around",1,1,"Lost Pints & Shiny Shoes",
-6796,"One for the Foxes","Take a Look Around",2,1,"When We Became None",
+7546,"One for the Foxes","Take a Look Around",1,1,"Lost Pints And Shiny Shoes",
 7546,"One for the Foxes","Take a Look Around",2,1,"When We Became None",
-7546,"One for the Foxes","Take a Look Around",3,1,"Port Na Dubh Ghall",
+6796,"One for the Foxes","Take a Look Around",2,1,"When We Became None",
 6796,"One for the Foxes","Take a Look Around",3,1,"Bat In The Cap",
+7546,"One for the Foxes","Take a Look Around",3,1,"Port Na Dubh Ghall",
 7546,"One for the Foxes","Take a Look Around",3,2,"Bat In The Hat, The",18674
 7546,"One for the Foxes","Take a Look Around",4,1,"Velvet Strand",
 6796,"One for the Foxes","Take a Look Around",4,1,"Velvet Strand",
@@ -137135,7 +137272,7 @@ id,artist,recording,track,number,tune,tune_id
 3705,"Richard O'Mealy","BBC Recordings",6,1,"Sligo Lasses",14867
 3705,"Richard O'Mealy","BBC Recordings",7,1,"Smash The Windows",101
 3705,"Richard O'Mealy","BBC Recordings",8,1,Donegal,14101
-3705,"Richard O'Mealy","BBC Recordings",9,1,Pomeroy,
+3705,"Richard O'Mealy","BBC Recordings",9,1,Pomeroy,1858
 3705,"Richard O'Mealy","BBC Recordings",10,1,"Mourne Shore",1314
 6739,"Richard Robinson with Tony Cooke","It's an Ill Wind ...",1,1,"Northern Lass, The",19484
 6739,"Richard Robinson with Tony Cooke","It's an Ill Wind ...",1,2,"Paddy Keenan's",5012
@@ -137182,7 +137319,7 @@ id,artist,recording,track,number,tune,tune_id
 752,"Richard Searles","Emerald Castles",13,1,"Captain Higgins",17021
 752,"Richard Searles","Emerald Castles",14,1,"Morgan Magan",6198
 2395,"Richard Thompson","Strict Tempo!",1,1,"New-Fangled Flogging",
-2395,"Richard Thompson","Strict Tempo!",1,2,Kerry,2188
+2395,"Richard Thompson","Strict Tempo!",1,2,"Kerry Reel",
 2395,"Richard Thompson","Strict Tempo!",2,1,"Vaillance Polka Militaire",
 2395,"Richard Thompson","Strict Tempo!",2,2,Belfast,5241
 2395,"Richard Thompson","Strict Tempo!",3,1,Glencoe,6235
@@ -137735,7 +137872,7 @@ id,artist,recording,track,number,tune,tune_id
 4180,"Roaring Mary","Traditional Irish Music",4,2,"Bunch Of Keys, The",338
 4180,"Roaring Mary","Traditional Irish Music",4,3,"Polska Gan Ainm",
 4180,"Roaring Mary","Traditional Irish Music",5,1,"Happy A",4837
-4180,"Roaring Mary","Traditional Irish Music",5,2,"Cos, The",
+4180,"Roaring Mary","Traditional Irish Music",5,2,"Cos, The",27067
 4180,"Roaring Mary","Traditional Irish Music",5,3,"Up And Around The Bend",
 4180,"Roaring Mary","Traditional Irish Music",6,1,"Fair Maids Of Loughrea",
 4180,"Roaring Mary","Traditional Irish Music",6,2,"John Dwyer's",2708
@@ -156168,7 +156305,7 @@ id,artist,recording,track,number,tune,tune_id
 6373,"Susan Mashiyama","Dance of the Fairies",12,1,Alleluia,4303
 1186,"Susan McKeown",Lowlands,1,1,"An Nighean Dubh",
 1186,"Susan McKeown",Lowlands,2,1,"Johnny Coughlin",
-1186,"Susan McKeown",Lowlands,3,1,"Hare's Lament, The",
+1186,"Susan McKeown",Lowlands,3,1,"Hare's Lament, The",27069
 1186,"Susan McKeown",Lowlands,4,1,"Slan Agus Beannacht",
 1186,"Susan McKeown",Lowlands,5,1,"Snows They Melt The Soonest, The",
 1186,"Susan McKeown",Lowlands,6,1,"Nansai Og Ni Obarlain",
@@ -160822,8 +160959,8 @@ id,artist,recording,track,number,tune,tune_id
 3046,"The Chieftains","Chappell Recorded Music Library - National Ireland",22,1,"Óilean Eadaigh",
 3046,"The Chieftains","Chappell Recorded Music Library - National Ireland",23,1,"Reels Set",
 3046,"The Chieftains","Chappell Recorded Music Library - National Ireland",24,1,"Hornpipes Set",
-7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,1,"Foggy Dew, The",2516
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,1,"Tarbolton, The",560
+7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,1,"Foggy Dew, The",2516
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,2,"Lucy Campbell",1552
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,3,"Carolan's Receipt For Drinking",1493
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,4,"Tuamgraney Castle",1927
@@ -160831,12 +160968,12 @@ id,artist,recording,track,number,tune,tune_id
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",1,6,"Morning Star, The",828
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",2,1,"Rocky Road To Dublin, The",593
 7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",2,1,"Mna Na HEireann",3890
-7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",3,1,"My Lagan Love",2652
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",3,1,"Morning Dew, The",69
+7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",3,1,"My Lagan Love",2652
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",4,1,"Brian Boru's",21849
 7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",4,1,"Carolan's Welcome",1055
-7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",5,1,"Long Black Veil, The",
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",5,1,"Carolina Rua",
+7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",5,1,"Long Black Veil, The",
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",5,2,"Ladies' Pantalettes, The",2050
 7921,"The Chieftains","Chronicles : 60 Years Of The Chieftains",6,1,"Around The House And Mind The Dresser",15146
 7922,"The Chieftains","Chronicles : 60 Years Of The Chieftains",6,1,"Boil The Breakfast Early",3
@@ -161035,7 +161172,7 @@ id,artist,recording,track,number,tune,tune_id
 117,"The Chieftains","Tears Of Stone",6,2,"Promenade, The",409
 117,"The Chieftains","Tears Of Stone",7,1,"Factory Girl",3941
 117,"The Chieftains","Tears Of Stone",8,1,"Deserted Soldier",
-117,"The Chieftains","Tears Of Stone",8,2,Kerry,2188
+117,"The Chieftains","Tears Of Stone",8,2,"Kerry Slide",
 117,"The Chieftains","Tears Of Stone",9,1,"Ye Rambling Boys Of Pleasure",
 117,"The Chieftains","Tears Of Stone",10,1,"Sake In The Jar",
 117,"The Chieftains","Tears Of Stone",11,1,"Raglan Road",1441
@@ -171672,7 +171809,7 @@ id,artist,recording,track,number,tune,tune_id
 1361,"The Tannahill Weavers","Cullen Bay",1,2,"Haughs O' Cromdale, The",1113
 1361,"The Tannahill Weavers","Cullen Bay",2,1,"Fiddler, The",10185
 1361,"The Tannahill Weavers","Cullen Bay",2,2,"Fiddler's, The",14752
-1361,"The Tannahill Weavers","Cullen Bay",2,3,"Jenny Dang The Weaver (jig)",
+1361,"The Tannahill Weavers","Cullen Bay",2,3,"Jenny Dang The Weaver",17154
 1361,"The Tannahill Weavers","Cullen Bay",2,4,"Jenny Dang The Weaver",380
 1361,"The Tannahill Weavers","Cullen Bay",2,5,"Reel Of Tulloch, The",7033
 1361,"The Tannahill Weavers","Cullen Bay",3,1,"Joy Of My Heart",
@@ -181636,6 +181773,26 @@ id,artist,recording,track,number,tune,tune_id
 843,"Various Artists","Across The Waters - Irish Traditional Music From England",19,1,"Gan Ainm",
 843,"Various Artists","Across The Waters - Irish Traditional Music From England",20,1,"Lad O'Beirne's",406
 843,"Various Artists","Across The Waters - Irish Traditional Music From England",20,2,"Silver Spear, The",182
+8679,"Various Artists","Aifreann 2 : Sean O Riada",1,1,"Cor: AN IONTROID",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",2,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",3,1,"Cor: KYRIE Agus AN GHLOIR",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",4,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",5,1,"Cor: AN SALM",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",6,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",7,1,"Cor: Ofrail - IOMANN OFRALA",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",8,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",9,1,"Cor: SANCTUS",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",10,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",11,1,"Cor: RUNDIAMHAIR AN CREIDIMH",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",12,1,"Cor: AR NATHAIR",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",13,1,"Cor AGNUS DEI",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",14,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",15,1,"Cor: IOMANN COMAOINEACH 1",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",16,1,"Cor: IOMANN COMAOINEACH 2",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",17,1,Sagart,
+8679,"Various Artists","Aifreann 2 : Sean O Riada",18,1,"Cor: IOMANN - Beannaigh Sinn A Athair",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",19,1,"Sagart : Paideracha - (1) Paidir Do Naomh Gobnait (2) Paidir Do Bhas Naofa (3) Altu Roimh Bia",
+8679,"Various Artists","Aifreann 2 : Sean O Riada",20,1,"Cor: IOMANN - Caoineadh Na dTri Muire",
 5723,"Various Artists","All In Good Time : CD 1",1,1,"Maids Of Castlebar, The",1949
 5723,"Various Artists","All In Good Time : CD 1",1,2,"Collier's, The",1051
 5723,"Various Artists","All In Good Time : CD 1",2,1,"Groves Of Donaghmore, The",
@@ -183043,12 +183200,12 @@ id,artist,recording,track,number,tune,tune_id
 2738,"Various Artists","Ceilidh House Sessions",15,2,Pottinger's,4696
 2738,"Various Artists","Ceilidh House Sessions",15,3,"Mountain Road, The",68
 2738,"Various Artists","Ceilidh House Sessions",15,4,"Lark In The Morning, The",14182
-6892,"Various Artists","Celtic Céilí",1,1,"Centenary, The",3655
 431,"Various Artists","Celtic Ceili",1,1,"Congress, The",208
-431,"Various Artists","Celtic Ceili",1,2,"Tim Moloney's",621
+6892,"Various Artists","Celtic Céilí",1,1,"Centenary, The",3655
 6892,"Various Artists","Celtic Céilí",1,2,"Henry Joe",19643
-6892,"Various Artists","Celtic Céilí",1,3,"Kevin Barry",19642
+431,"Various Artists","Celtic Ceili",1,2,"Tim Moloney's",621
 431,"Various Artists","Celtic Ceili",1,3,"Silver Spear, The",182
+6892,"Various Artists","Celtic Céilí",1,3,"Kevin Barry",19642
 431,"Various Artists","Celtic Ceili",1,4,"Maid Of Mount Cisco, The",432
 431,"Various Artists","Celtic Ceili",2,1,"Kilmore, The",
 6892,"Various Artists","Celtic Céilí",2,1,"Trip To Down, The",891
@@ -183302,10 +183459,10 @@ id,artist,recording,track,number,tune,tune_id
 3792,"Various Artists","Celtic Grooves",8,1,"Sporting Paddy",430
 3792,"Various Artists","Celtic Grooves",9,1,"Morning Has Broken",1578
 3792,"Various Artists","Celtic Grooves",9,2,"Monaghan, The",67
-7167,"Various Artists","Celtic Jigs & Reels",1,1,Cumberland,5957
 7169,"Various Artists","Celtic Jigs & Reels",1,1,"Fermoy Lassies",219
-7169,"Various Artists","Celtic Jigs & Reels",1,2,"Mountain Road",68
+7167,"Various Artists","Celtic Jigs & Reels",1,1,Cumberland,5957
 7167,"Various Artists","Celtic Jigs & Reels",1,2,"Rosin The Bow",7639
+7169,"Various Artists","Celtic Jigs & Reels",1,2,"Mountain Road",68
 7169,"Various Artists","Celtic Jigs & Reels",1,3,"Ril An Gabha",
 7169,"Various Artists","Celtic Jigs & Reels",2,1,Rioghan's,
 7167,"Various Artists","Celtic Jigs & Reels",2,1,"Drowsy Maggie",27
@@ -183330,62 +183487,62 @@ id,artist,recording,track,number,tune,tune_id
 7167,"Various Artists","Celtic Jigs & Reels",6,2,"Irish Washerwoman",92
 7167,"Various Artists","Celtic Jigs & Reels",6,3,"Blackberry Blossom",10176
 7169,"Various Artists","Celtic Jigs & Reels",6,3,"Siamsa, The",8542
-7169,"Various Artists","Celtic Jigs & Reels",7,1,"Boys Of The Lough, The",343
 7167,"Various Artists","Celtic Jigs & Reels",7,1,"Morning Dew",69
+7169,"Various Artists","Celtic Jigs & Reels",7,1,"Boys Of The Lough, The",343
 7169,"Various Artists","Celtic Jigs & Reels",7,2,"Foxhunters, The",511
-7169,"Various Artists","Celtic Jigs & Reels",8,1,"Moving Cloud, The",1091
 7167,"Various Artists","Celtic Jigs & Reels",8,1,"Down Express",18148
+7169,"Various Artists","Celtic Jigs & Reels",8,1,"Moving Cloud, The",1091
 7167,"Various Artists","Celtic Jigs & Reels",8,2,"Waverley Steps",12247
 7169,"Various Artists","Celtic Jigs & Reels",8,2,"Jenny's Chickens",756
 7167,"Various Artists","Celtic Jigs & Reels",8,3,"Flowers Of Edinburgh",2549
 7167,"Various Artists","Celtic Jigs & Reels",9,1,"Blackthorn Stick",702
 7169,"Various Artists","Celtic Jigs & Reels",9,1,"Mountain Road, The",68
-7169,"Various Artists","Celtic Jigs & Reels",9,2,"Mason's Apron, The",74
 7167,"Various Artists","Celtic Jigs & Reels",9,2,Kesh,55
+7169,"Various Artists","Celtic Jigs & Reels",9,2,"Mason's Apron, The",74
 7167,"Various Artists","Celtic Jigs & Reels",10,1,Banshee,8
 7169,"Various Artists","Celtic Jigs & Reels",10,1,"Saddle The Pony",307
 7169,"Various Artists","Celtic Jigs & Reels",10,2,"Blackthorn Stick",702
-7169,"Various Artists","Celtic Jigs & Reels",11,1,Salamanca,99
 7167,"Various Artists","Celtic Jigs & Reels",11,1,"Big John McNeil Of Barra",1002
+7169,"Various Artists","Celtic Jigs & Reels",11,1,Salamanca,99
 7167,"Various Artists","Celtic Jigs & Reels",11,2,"Trip To Windsor",1074
 7169,"Various Artists","Celtic Jigs & Reels",11,2,"Humours Of Scariff",1748
-7169,"Various Artists","Celtic Jigs & Reels",11,3,"Man Of Aran",973
 7167,"Various Artists","Celtic Jigs & Reels",11,3,"Paddy's Trip To Scotland",1303
+7169,"Various Artists","Celtic Jigs & Reels",11,3,"Man Of Aran",973
 7167,"Various Artists","Celtic Jigs & Reels",12,1,Ferry,7690
 7169,"Various Artists","Celtic Jigs & Reels",12,1,"Pratie In The Gander's Hole, The",401
-7169,"Various Artists","Celtic Jigs & Reels",12,2,"Donnybrook Fair",26
 7167,"Various Artists","Celtic Jigs & Reels",12,2,"Mucking O' Geordie's Byre",1110
+7169,"Various Artists","Celtic Jigs & Reels",12,2,"Donnybrook Fair",26
 7167,"Various Artists","Celtic Jigs & Reels",12,3,"Wee Todd",7310
 7169,"Various Artists","Celtic Jigs & Reels",12,3,"Sixpenny Money",387
-7169,"Various Artists","Celtic Jigs & Reels",13,1,"Scholar, The",94
 7167,"Various Artists","Celtic Jigs & Reels",13,1,"Bobby Stenhouse",
+7169,"Various Artists","Celtic Jigs & Reels",13,1,"Scholar, The",94
 7167,"Various Artists","Celtic Jigs & Reels",13,2,"Braes Of Glenifer",
 7169,"Various Artists","Celtic Jigs & Reels",13,2,"Father Kelly's",791
-7169,"Various Artists","Celtic Jigs & Reels",13,3,"St. Anne's",103
 7167,"Various Artists","Celtic Jigs & Reels",13,3,"Girl With The Blue Dress On",5762
+7169,"Various Artists","Celtic Jigs & Reels",13,3,"St. Anne's",103
 7167,"Various Artists","Celtic Jigs & Reels",14,1,"De'il Amongst The Tailors",259
 7169,"Various Artists","Celtic Jigs & Reels",14,1,"Whistling Postman, The",587
-7169,"Various Artists","Celtic Jigs & Reels",14,2,"Bride's Favourite, The",3746
 7167,"Various Artists","Celtic Jigs & Reels",14,2,"Speed The Plough",1191
+7169,"Various Artists","Celtic Jigs & Reels",14,2,"Bride's Favourite, The",3746
 7167,"Various Artists","Celtic Jigs & Reels",15,1,"Paddy Ryan's Dream",79
 7169,"Various Artists","Celtic Jigs & Reels",15,1,Jackson's,1311
-7169,"Various Artists","Celtic Jigs & Reels",15,2,"Boys Of Ballisodare",535
 7167,"Various Artists","Celtic Jigs & Reels",15,2,Doherty's,233
+7169,"Various Artists","Celtic Jigs & Reels",15,2,"Boys Of Ballisodare",535
 7167,"Various Artists","Celtic Jigs & Reels",15,3,McGinley's,472
 7167,"Various Artists","Celtic Jigs & Reels",16,1,"Dashing White Sergeant",6319
 7169,"Various Artists","Celtic Jigs & Reels",16,1,"Ha'penny Bridge, The",62
-7169,"Various Artists","Celtic Jigs & Reels",16,2,Whelan's,1447
 7167,"Various Artists","Celtic Jigs & Reels",16,2,"Rose Tree",16009
+7169,"Various Artists","Celtic Jigs & Reels",16,2,Whelan's,1447
 7167,"Various Artists","Celtic Jigs & Reels",16,3,"Donald Dunn",4628
 7167,"Various Artists","Celtic Jigs & Reels",17,1,"100 Pipers",1232
 7169,"Various Artists","Celtic Jigs & Reels",17,1,"Old Killeavy",
-7169,"Various Artists","Celtic Jigs & Reels",17,2,"Boul' Redmond O'Hanlon, The",
 7167,"Various Artists","Celtic Jigs & Reels",17,2,"Athernie Lodge",12943
+7169,"Various Artists","Celtic Jigs & Reels",17,2,"Boul' Redmond O'Hanlon, The",
 7167,"Various Artists","Celtic Jigs & Reels",17,3,Jackson's,2699
 7167,"Various Artists","Celtic Jigs & Reels",18,1,Tarbolton,560
 7169,"Various Artists","Celtic Jigs & Reels",18,1,"Kesh, The",55
-7169,"Various Artists","Celtic Jigs & Reels",18,2,"Merry Rover, The",23895
 7167,"Various Artists","Celtic Jigs & Reels",18,2,"Longford Collector",563
+7169,"Various Artists","Celtic Jigs & Reels",18,2,"Merry Rover, The",23895
 7167,"Various Artists","Celtic Jigs & Reels",18,3,"Sailor's Bonnet",570
 7169,"Various Artists","Celtic Jigs & Reels",19,1,"Storyteller, The",765
 7169,"Various Artists","Celtic Jigs & Reels",19,2,"Tom Spillane's",1428
@@ -187663,7 +187820,7 @@ id,artist,recording,track,number,tune,tune_id
 8510,"Various Artists","Irish Music: The Living Tradition",16,1,"Brian O'Kane's #2",6879
 8510,"Various Artists","Irish Music: The Living Tradition",17,1,"Roaring Mary",762
 8510,"Various Artists","Irish Music: The Living Tradition",17,2,"Longford Collector, The",563
-6267,"Various Artists","Irish Nights, Volume 1",1,1,"Kerry, The",2188
+6267,"Various Artists","Irish Nights, Volume 1",1,1,"Kerry Jig, The",
 6267,"Various Artists","Irish Nights, Volume 1",1,2,"Orphan, The",217
 6267,"Various Artists","Irish Nights, Volume 1",1,3,"Jig Of Slurs, The",35
 6267,"Various Artists","Irish Nights, Volume 1",2,1,"Whiskey In The Jar",17938
@@ -196557,7 +196714,7 @@ id,artist,recording,track,number,tune,tune_id
 2695,"Various Artists","The Sound Of Coleman Country",6,2,"Pigeon On The Gate, The",517
 2695,"Various Artists","The Sound Of Coleman Country",7,1,"Ploughboy, The",8948
 2695,"Various Artists","The Sound Of Coleman Country",8,1,"Killavil, The",7317
-2695,"Various Artists","The Sound Of Coleman Country",9,1,"(another) Killavil Jig",
+2695,"Various Artists","The Sound Of Coleman Country",9,1,"Killavil, The",
 2695,"Various Artists","The Sound Of Coleman Country",9,2,"Rambling Pitchfork, The",89
 2695,"Various Artists","The Sound Of Coleman Country",10,1,"Ballad Of Michael Coleman, The",
 2695,"Various Artists","The Sound Of Coleman Country",11,1,"Nine Points Of Roguery, The",429
@@ -199144,7 +199301,7 @@ id,artist,recording,track,number,tune,tune_id
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",1,3,"Sandy Duff",44
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",2,1,"Willows, The",11233
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",2,2,"Three Ashes, The",19164
-1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",3,1,"Hare's Lament, The",
+1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",3,1,"Hare's Lament, The",27069
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",3,2,"Carrock Fell",
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",3,3,"Jumping The Beck",
 1578,"Vicki Swan And Jonny Dyer","Scatter Pipes",4,1,"Broken Drone, The",
